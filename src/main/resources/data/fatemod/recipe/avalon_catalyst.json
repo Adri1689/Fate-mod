@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:diamond" },
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:amethyst_shard" },
+    { "item": "minecraft:redstone" }
+  ],
+  "result": { "id": "fatemod:avalon_catalyst", "count": 1 }
+}

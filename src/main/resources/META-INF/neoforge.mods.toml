@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="fatemod"
+version="0.2.0"
+displayName="Fate: Guerra del Santo Grial"
+description='''
+Mod inspirado en Fate/stay night y Fate/Zero. Invoca a Artoria (Saber) o Gilgamesh (Archer) y usa sus poderes.
+'''
+
+[[dependencies.fatemod]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.fatemod]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
